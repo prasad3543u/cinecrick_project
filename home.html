@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineCrick Home</title>
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+
+  <!-- 2-line welcome message -->
+  <div class="top-info">
+    🎬 Welcome to CineCrick — Movies & Cricket in One Place <br />
+    Book matches, tickets, and stay updated!
+  </div>
+
+  <!-- BIG HEADER (fixed) -->
+  <header class="big-header">
+    <div class="brand">CineCrick</div>
+
+    <!-- NAV ROW BELOW BRAND -->
+    <nav class="nav-row" id="navRow">
+      <button class="nav-btn" data-menu="movies">Movies</button>
+      <button class="nav-btn" data-menu="cricket">Cricket</button>
+      <button class="nav-btn" data-menu="bookings">Bookings</button>
+      <button class="nav-btn" data-menu="news">News</button>
+      <button class="nav-btn" data-menu="account">Account</button>
+    </nav>
+
+    <!-- DROPDOWN PANEL (search + scroll list) -->
+    <section class="drop-panel" id="dropPanel" aria-hidden="true">
+      <div class="drop-head">
+        <div class="drop-title" id="dropTitle">Menu</div>
+        <button class="close-btn" id="closeDrop">✖</button>
+      </div>
+
+      <input
+        class="search"
+        id="dropSearch"
+        type="text"
+        placeholder="Search options..."
+        autocomplete="off"
+      />
+
+      <div class="drop-list" id="dropList"></div>
+    </section>
+  </header>
+
+  <!-- MAIN IMAGES AREA -->
+  <main class="main-content">
+    <section class="main-images">
+      <img src="https://images.unsplash.com/photo-1593341646782-e0b495cff86d?auto=format&fit=crop&w=1400&q=80" alt="Cricket">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1400&q=80" alt="Movies">
+      <img src="https://images.unsplash.com/photo-1517602302552-471fe67acf66?auto=format&fit=crop&w=1400&q=80" alt="Cinema">
+    </section>
+  </main>
+
+  <!-- USER DETAILS + LOGOUT BOTTOM -->
+  <footer class="bottom-info">
+    <div class="user-box">
+      <h2 id="userEmail">Hello, user</h2>
+      <p><b>Interest:</b> <span id="userInterest"></span></p>
+      <p><b>DOB:</b> <span id="userDob"></span></p>
+      <button id="logoutBottom">Logout</button>
+    </div>
+  </footer>
+
+  <script src="home.js"></script>
+</body>
+</html>
